@@ -2,9 +2,9 @@
 
 **한국어** | [English](README.md)
 
-**데이터를 분석하고, 결과를 검증하며, 팀이 다시 쓸 수 있는 자료와 도구로 정리합니다.**
+**데이터를 분석하고 검증하며, 실제로 동작하는 서비스와 팀이 다시 쓸 수 있는 도구로 연결합니다.**
 
-고려대학교 산업경영공학부에서 공부하고, 데이터 분석 학술동아리 **SDA를 창립해 회장으로 운영**하고 있습니다. 분석 프로젝트와 커뮤니티 운영, AI 보조 도구 제작을 함께 경험해왔습니다.
+고려대학교 산업경영공학부에서 공부하고, 데이터 분석 학회 **SDA를 창립해 회장으로 운영**하고 있습니다. 분석 프로젝트와 학회 운영, AI 기반 iOS·웹 서비스 및 도구 제작을 함께 경험해왔습니다.
 
 [전체 포트폴리오](https://github.com/jameshui0228/data-analysis-portfolio) · [Daily Friends (Live)](https://daily-friends-web.vercel.app) · [SDA 홈페이지](https://ku-sda.com) · [이메일](mailto:jameshui0228@gmail.com)
 
@@ -12,18 +12,18 @@
 
 | 작업 | 무엇을 했나 | 보러 가기 |
 |---|---|---|
-| **데일리 프렌즈 (AI 페르소나 웹 앱)** | 근거 추적형 LLM 기억 추출, 한국어 구어체 화법 엔진, PostgreSQL RLS·뷰 마스킹 및 126개 테스트 검증·라이브 배포 (3인 팀) | [사례 요약](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/daily-friends.ko.md) · [라이브 서비스](https://daily-friends-web.vercel.app) |
+| **데일리 프렌즈 — AI 페르소나 iOS·웹 서비스** | 3인 팀 창업 프로젝트 · SwiftUI iOS 앱 TestFlight 내부 배포 및 웹 서비스 Vercel 프로덕션 배포, Vertex AI Gemini 근거 검증·Supabase Realtime/RLS·APNs 푸시 연동 | [사례 요약](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/daily-friends.ko.md) · [라이브 서비스](https://daily-friends-web.vercel.app) |
 | **AI 조사 워크플로** | 정보의 출처·가정·반대 근거와 다음 행동을 관리하는 Codex 플러그인 제작 (586개 테스트 검증) | [도구와 검증](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/startup-intelligence.ko.md) |
-| **SDA 창립·운영** | 학습 커뮤니티를 만들고 세션·프로젝트·기록 체계를 운영, Next.js·Supabase 공식 홈페이지 구축 | [운영·웹사이트 사례](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/sda-leadership.ko.md) · [ku-sda.com](https://ku-sda.com) |
-| **데이터 기반 후보·역량 평가** | 여러 출처의 데이터를 연결하고 모델 검증·실행 제약을 반영해 최종 제안서 및 스카우팅 브리프 작성 | [SSG 분석 사례](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/kbo-foreign-player-recruitment.ko.md) · [MLB 저장소](https://github.com/jameshui0228/mlb-white-sox-scouting) |
+| **SDA 창립·운영** | 데이터 분석 학회를 만들고 세션·프로젝트·기록 체계를 운영, Next.js·Supabase 공식 홈페이지 구축 | [운영·웹사이트 사례](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/sda-leadership.ko.md) · [ku-sda.com](https://ku-sda.com) |
+| **데이터 기반 후보·스카우팅 분석** | MLB 277만 구 등 다출처 데이터를 연결하고 모델 검증·실행 제약을 반영해 최종 제안서 및 스카우팅 브리프 작성 | [SSG 분석 사례](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/kbo-foreign-player-recruitment.ko.md) · [MLB 저장소](https://github.com/jameshui0228/mlb-white-sox-scouting) |
 
 ## 주로 하는 일
 
-- **AI·LLM 서비스:** Vertex AI (Gemini), OpenAI API, JSON Schema 근거 검증, 한국어 구어체 화법 분석, 에이전트 CLI
+- **AI·LLM 서비스:** Vertex AI Gemini, OpenAI API, JSON Schema 근거 검증, 한국어 구어체 화법 분석, 에이전트 CLI
 - **분석·모델링:** Python, Pandas, NumPy, PyTorch, scikit-learn, CatBoost/LightGBM, 그룹·시계열 검증
-- **웹·DB·운영:** Next.js, TypeScript, Supabase (PostgreSQL·Auth·RLS·Edge Functions), SQLite, Vercel, 자동화 테스트
+- **앱·웹·백엔드:** SwiftUI iOS(TestFlight·APNs), Next.js, TypeScript, Supabase(PostgreSQL·Auth·Realtime·RLS·Edge Functions), SQLite, Vercel
 - **협업:** 문제 정의, 역할 조율, 보고서·발표 자료, 보안 감사, 활동 기록과 인수인계
 
 모델의 높은 점수뿐 아니라 **데이터의 출처, 검증 조건, 결과의 한계**도 함께 설명하려고 합니다. 팀 성과와 개인 기여를 구분하고, AI 보조 도구를 활용한 작업은 실제 산출물과 검증 기록으로 보여드립니다.
 
-관심 분야는 데이터 기반 의사결정, 기업·시장 조사, 업무 효율을 높이는 AI 도구입니다.
+관심 분야는 데이터 기반 의사결정, 실용적인 AI 서비스·도구 제작, 시장·제품 분석입니다.
