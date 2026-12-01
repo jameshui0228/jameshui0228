@@ -15,7 +15,7 @@
 | **데일리 프렌즈 — AI 페르소나 iOS·웹 서비스** | 3인 팀 창업 프로젝트 · SwiftUI iOS 앱 TestFlight 내부 배포 및 웹 서비스 Vercel 프로덕션 배포, Vertex AI Gemini 근거 검증·Supabase Realtime/RLS·APNs 푸시 연동 | [사례 요약](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/daily-friends.ko.md) · [라이브 서비스](https://daily-friends-web.vercel.app) |
 | **AI 조사 워크플로** | 정보의 출처·가정·반대 근거와 다음 행동을 관리하는 Codex 플러그인 제작 (586개 테스트 검증) | [도구와 검증](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/startup-intelligence.ko.md) |
 | **SDA 창립·운영** | 데이터 분석 학회를 만들고 세션·프로젝트·기록 체계를 운영, Next.js·Supabase 공식 홈페이지 구축 | [운영·웹사이트 사례](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/sda-leadership.ko.md) · [ku-sda.com](https://ku-sda.com) |
-| **데이터 기반 후보·스카우팅 분석** | MLB 277만 구 등 다출처 데이터를 연결하고 모델 검증·실행 제약을 반영해 최종 제안서 및 스카우팅 브리프 작성 | [SSG 분석 사례](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/kbo-foreign-player-recruitment.ko.md) · [MLB 저장소](https://github.com/jameshui0228/mlb-white-sox-scouting) |
+| **스포츠·스카우팅 데이터 분석** | MLB 277만 구·KBO 40개 팀-시즌(88만 구) 등 다출처 데이터를 연결하고 모델 검증·실행 제약·에디토리얼 시각화를 반영해 제안서와 매거진 리포트 작성 | [SSG 분석 사례](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/kbo-foreign-player-recruitment.ko.md) · [MLB 화이트삭스](https://github.com/jameshui0228/mlb-white-sox-scouting) · [KBO 승리 방정식](https://github.com/jameshui0228/kbo-winning-formula-2023-2026) |
 
 ## 주로 하는 일
 
