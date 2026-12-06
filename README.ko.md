@@ -17,8 +17,16 @@
 - **[데일리 프렌즈 — AI 페르소나 iOS·웹 서비스](https://daily-friends-web.vercel.app)** · 공동 창립자 & CTO (3인 팀) · [사례 요약](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/daily-friends.ko.md)<br/>
   SwiftUI iOS(TestFlight 내부 테스트), 웹(Vercel), Supabase 백엔드(11개 SQL 마이그레이션 · Realtime · RLS · APNs)를 구축했습니다. 지인 테스트에서 확인된 지연·비용 문제를 해결하기 위해 경량 Vertex AI Gemini Flash와 승인 사실 기반 검증·후처리·캐싱 구조로 전환했고 자동화 테스트 206건으로 검증했습니다.
 
+  <a href="https://daily-friends-web.vercel.app">
+    <img src="assets/daily-friends-showcase.png" alt="데일리 프렌즈 랜딩, 마이룸, 2D 성수역 광장 화면" width="100%" />
+  </a>
+
 - **[고려대학교 데이터 분석 학회 SDA 창립·운영](https://ku-sda.com)** · 공동 창립자 · 1~3기 회장 · [운영 사례](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/sda-leadership.ko.md)<br/>
   3개 기수 매주 정규 세션 21회차 발표와 2026 BDAI SUMMIT 발표를 이끌었습니다. Codex로 Next.js·TypeScript·Supabase 기반 공식 웹사이트 `ku-sda.com`과 내부 대회 CSV 자동 채점 페이지를 구축(40개 SQL · Playwright E2E 71건)하고 비개발 운영진용 인수인계 문서를 남겼습니다.
+
+  <a href="https://ku-sda.com">
+    <img src="assets/ku-sda-preview.png" alt="고려대학교 데이터 분석 학회 SDA 공식 웹사이트 ku-sda.com" width="100%" />
+  </a>
 
 - **[근거 정리용 AI 리서치 CLI 도구](https://github.com/jameshui0228/korea-startup-intelligence-team-marketplace)** · 개인 오픈소스 (Python · SQLite) · [정리 문서](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/startup-intelligence.ko.md)<br/>
   LLM 리서치에서 추측이 사실처럼 섞이는 문제를 줄이기 위해 원문 출처, 확인된 사실, 검증할 가정, 반대 근거를 SQLite에 분리 기록하는 워크플로를 설계하고 Python 테스트 586건으로 검증했습니다.

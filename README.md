@@ -17,8 +17,16 @@ I study Industrial Management Engineering at Korea University and founded **SDA*
 - **[Daily Friends — AI Persona iOS & Web App](https://daily-friends-web.vercel.app)** · Co-Founder & CTO (3-person team) · [Case Study](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/daily-friends.md)<br/>
   Built SwiftUI iOS (TestFlight internal beta), Web PWA (Vercel), and Supabase backend (11 SQL migrations, Realtime, RLS, APNs). Switched from heavier models to Vertex AI Gemini Flash + approved-fact grounding, post-processing, and match-eval caching; verified with 206 automated tests.
 
+  <a href="https://daily-friends-web.vercel.app">
+    <img src="assets/daily-friends-showcase.png" alt="Daily Friends live landing, MyRoom, and 2D Seoul Plaza screens" width="100%" />
+  </a>
+
 - **[KU-SDA: Data Analytics Society & Official Platform](https://ku-sda.com)** · Co-Founder & President (3 cohorts) · [Case Study](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/sda-leadership.md)<br/>
   Led 21 weekly regular sessions and presented at 2026 BDAI SUMMIT. Shipped `ku-sda.com` and internal CSV auto-scoring on Next.js, TypeScript, and Supabase (40 SQL migrations, Storage, RLS), verified with 71 Playwright E2E tests and handed over with non-developer operating docs.
+
+  <a href="https://ku-sda.com">
+    <img src="assets/ku-sda-preview.png" alt="KU-SDA official website ku-sda.com" width="100%" />
+  </a>
 
 - **[Evidence-Tracked AI Research CLI](https://github.com/jameshui0228/korea-startup-intelligence-team-marketplace)** · Open-Source (Python · SQLite) · [Case Study](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/startup-intelligence.md)<br/>
   Separates primary sources, confirmed facts, assumptions, and counterevidence in SQLite so LLM research does not mix guesses with verified facts; validated with 586 Python tests.
