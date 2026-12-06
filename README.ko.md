@@ -22,7 +22,7 @@
   </a>
 
 - **[고려대학교 데이터 분석 학회 SDA 창립·운영](https://ku-sda.com)** · 공동 창립자 · 1~3기 회장 · [운영 사례](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/sda-leadership.ko.md)<br/>
-  아무것도 없던 상태에서 학회를 직접 창립해 3개 기수 커리큘럼을 설계하고, 매주 정규 세션 21회차 발표와 2026 BDAI SUMMIT 발표를 이끌었습니다. 기수별 세션 자료와 부원들의 프로젝트 결과물이 흩어지지 않고 쌓이도록 기획부터 개발·배포까지 혼자 직접 공식 웹사이트 `ku-sda.com`과 내부 대회 CSV 자동 채점 시스템을 구축했으며, Next.js·TypeScript·Supabase 40개 SQL 마이그레이션과 Playwright E2E 71건 검증, 비개발 운영진용 인수인계 문서까지 마무리했습니다.
+  학회 설립부터 3개 기수 커리큘럼과 운영 체계를 직접 세우고, 매주 정규 세션 21회차와 2026 BDAI SUMMIT 발표를 이끌었습니다. 기수별 세션과 부원들의 결과물을 한곳에 아카이빙하기 위해 기획부터 개발·배포까지 단독으로 공식 웹사이트 `ku-sda.com`과 내부 대회 CSV 자동 채점 시스템을 구축했으며, Next.js·TypeScript·Supabase 40개 SQL, Playwright E2E 71건 검증, 비개발 운영진 인수인계 문서까지 마무리했습니다.
 
   <a href="https://ku-sda.com">
     <img src="assets/ku-sda-preview.png" alt="고려대학교 데이터 분석 학회 SDA 공식 웹사이트 ku-sda.com" width="100%" />
