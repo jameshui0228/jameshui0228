@@ -35,6 +35,13 @@ I study Industrial Management Engineering at Korea University and co-founded **S
 
 ### Data Analysis, Modeling & Scouting
 
+- **[Statiz KBO Pre-Game Win Prediction — 2nd Place (2026)](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/statiz-kbo-prediction.md)** · `Pre-Game API Snapshots · CatBoost Ensemble · 232 Live Games`<br/>
+  Built a leakage-free pre-game API snapshot pipeline and iterated from V2 to the V10 CatBoost ensemble, lifting accuracy on the shared 155-game validation split from `49.0%` to `62.6%`. To counter home-team bias and overconfidence observed in live play, applied `0.65` logit shrinkage and a `42.5–57.5%` probability cap across 232 sequential V11 live games (`55.6%` accuracy, `0.591` ROC-AUC, `0.246` Brier), finishing 2nd place overall.
+
+  <a href="https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/statiz-kbo-prediction.md">
+    <img src="assets/statiz-kbo-prediction.png" alt="Statiz KBO Win Prediction 2nd Place model evolution ladder and V11 232-game live reliability curve" width="100%" />
+  </a>
+
 - **[Samsung Lions FA Valuation & 2027 Simulation](https://github.com/jameshui0228/samsung-lions-fa-valuation-2026-2027)** · `882K 3D Pitches · Skill PCA · 10K Monte Carlo` · [Case Study](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/samsung-lions-fa-valuation-2026-2027.md)<br/>
   Used 882K-pitch 3D expected metrics (`xERA 5-Fold CV R² 0.582`, Empirical-Bayes `xwOBA`) and 8D/10D skill PCA embeddings to separate Tae-In Won's unlucky undervaluation (`ERA 4.52` vs `xERA 3.56`) from Ja-Wook Koo's `.415` BABIP spike. Combined KBO ABS zone-jump testing (`p = 0.00003`) with a 10,000-run 2027 Monte Carlo simulation showing how distributed `+7.8 WAR` replacement restores a dual-departure baseline from `72.3` to `78.7` wins (`85.8%` playoff odds).
 
@@ -64,13 +71,12 @@ I study Industrial Management Engineering at Korea University and co-founded **S
   </a>
 
 <details>
-<summary><strong>More Analytics, Optimization & ML Projects (5 studies)</strong></summary>
+<summary><strong>More Analytics, Optimization & ML Projects (4 studies)</strong></summary>
 
 - **[2027 KBO Unsigned FA Valuation & Optimal Matching](https://github.com/jameshui0228/kbo-2027-fa-optimal-fit-matching)** — 882K 3D pitches, FA compensation taxes, Hungarian linear assignment & 10,000-run Monte Carlo simulation.
 - **[KBO Count Game Theory & Absorbing Markov Chain](https://github.com/jameshui0228/kbo-count-game-theory-2023-2026)** — 12-state absorbing Markov chain, 2D kernel expected-wOBA surface & within-pitcher fixed effects.
 - **[KBO Summer Heat Physics (2023–2026)](https://github.com/jameshui0228/kbo-summer-heat-physics-2023-2026)** — 2,866-game weather + 882K 3D pitch aerodynamics & Gocheok Dome natural experiment.
 - **[KBO Foreign Player Recruitment (23p Proposal)](https://github.com/jameshui0228/kbo-foreign-player-recruitment)** — 1,745 multi-league players; identified entity-level validation drop (`AUC 0.833 → 0.650`) and integrated contract constraints.
-- **[Statiz KBO Pre-Game Win Prediction (2nd Place)](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/statiz-kbo-prediction.md)** — Daily API snapshots across 232 live games with probability calibration in the overconfident 60–70% band.
 
 See the complete evidence-linked index in [**data-analysis-portfolio**](https://github.com/jameshui0228/data-analysis-portfolio).
 

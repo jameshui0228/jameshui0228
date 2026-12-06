@@ -35,6 +35,13 @@
 
 ### 데이터 분석 · 모델링 · 스카우팅
 
+- **[스탯티즈 KBO 실시간 승부예측 — 최종 2위 (2026)](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/statiz-kbo-prediction.ko.md)** · `경기 전 API 스냅샷 · CatBoost 앙상블 · 232경기 실전 운영`<br/>
+  경기 후 정보와 당일 데이터 누수를 차단한 경기 전 API 스냅샷 파이프라인을 구축해 V2에서 V10 앙상블까지 고도화했습니다. 동일 155경기 검증 정확도를 `49.0%`에서 `62.6%`로 끌어올렸고, 실전 운영에서 확인된 홈팀 편향과 확률 과신 구간을 로짓 축소 `0.65`와 `42.5–57.5%` 상한으로 보정해 V11 232경기 순차 라이브 예측(`정확도 55.6%`, `ROC-AUC 0.591`, `Brier 0.246`)을 운영하며 최종 2위를 기록했습니다.
+
+  <a href="https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/statiz-kbo-prediction.ko.md">
+    <img src="assets/statiz-kbo-prediction.png" alt="스탯티즈 KBO 승부예측 최종 2위 모델 진화 사다리 및 V11 232경기 실전 라이브 확률 보정 곡선" width="100%" />
+  </a>
+
 - **[삼성 라이온즈 FA 가치평가 & 2027 시뮬레이션](https://github.com/jameshui0228/samsung-lions-fa-valuation-2026-2027)** · `88만 구 3D · 스킬 PCA · 1만 회 몬테카를로` · [사례 요약](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/samsung-lions-fa-valuation-2026-2027.ko.md)<br/>
   88만 구 3D 트래킹 기반 기대성적(`xERA 5-Fold CV R² 0.582`, Empirical-Bayes `xwOBA`)과 8D·10D 스킬 PCA 임베딩으로 원태인의 불운 저평가(`ERA 4.52` vs `xERA 3.56`)와 구자욱의 BABIP 과열(`.415`)을 분리해 냈습니다. KBO ABS 존 급변 검정(`p = 0.00003`)과 2027 시즌 1만 회 몬테카를로 시뮬레이션으로 동시 이탈 시 무보강 `72.3승`에서 분산 대체 `+7.8 WAR` 적용 시 `78.7승`(5강 `85.8%`)까지 복원되는 전략을 제시했습니다.
 
@@ -64,13 +71,12 @@
   </a>
 
 <details>
-<summary><strong>추가 분석 · 최적화 · ML 프로젝트 5건 보기</strong></summary>
+<summary><strong>추가 분석 · 최적화 · ML 프로젝트 4건 보기</strong></summary>
 
 - **[2027 KBO 미계약 FA 적정 몸값 & 최적 매칭](https://github.com/jameshui0228/kbo-2027-fa-optimal-fit-matching)** — 88만 구 3D · A/B/C 등급 보상 부담 · 헝가리안 최적 배정 · 1만 회 몬테카를로 시뮬레이션.
 - **[KBO 카운트 게임이론 · 흡수 마르코프 체인](https://github.com/jameshui0228/kbo-count-game-theory-2023-2026)** — 12상태 흡수 마르코프 체인, 2D 커널 기대 wOBA 곡면 및 투수 고정효과 분석.
 - **[KBO 여름 폭염 물리학 (2023–2026)](https://github.com/jameshui0228/kbo-summer-heat-physics-2023-2026)** — 2,866경기 기상 · 88만 구 3D 공기역학 및 고척돔 자연실험.
 - **[외국인 선수 영입 의사결정 제안서 (23p)](https://github.com/jameshui0228/kbo-foreign-player-recruitment)** — 다출처 1,745명 통합, 선수 단위 검증 한계(`AUC 0.833 → 0.650`) 확인 후 계약·시장 조건 반영.
-- **[스탯티즈 KBO 경기 전 승부 예측 (최종 2위)](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/statiz-kbo-prediction.ko.md)** — 일별 API 스냅샷으로 232경기 실전 운영 및 60–70% 확률 과신 보정.
 
 전체 근거·산출물 목록은 [**data-analysis-portfolio**](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/README.ko.md)에서 확인할 수 있습니다.
 
