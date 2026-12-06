@@ -4,7 +4,7 @@
 
 **Turning messy questions into verified analyses, working AI products, and reusable tools.**
 
-I study Industrial Management Engineering at Korea University and founded **SDA**, a student-led data analytics society where I serve as president. My work spans AI-assisted product engineering, causal/statistical modeling, and community operations.
+I study Industrial Management Engineering at Korea University and co-founded **SDA**, a student-led data analytics society where I serve as president. My work spans AI product engineering, statistical modeling, data analysis, and community operations.
 
 [Full Portfolio](https://github.com/jameshui0228/data-analysis-portfolio) · [Daily Friends (Live)](https://daily-friends-web.vercel.app) · [SDA](https://ku-sda.com) · [Email](mailto:jameshui0228@gmail.com)
 
@@ -14,8 +14,8 @@ I study Industrial Management Engineering at Korea University and founded **SDA*
 
 ### AI Products & Platforms
 
-- **[Daily Friends — AI Persona iOS & Web App](https://daily-friends-web.vercel.app)** · Co-Founder & CTO (3-person team) · [Case Study](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/daily-friends.md)<br/>
-  Built SwiftUI iOS (TestFlight internal beta), Web PWA (Vercel), and Supabase backend (11 SQL migrations, Realtime, RLS, APNs). Switched from heavier models to Vertex AI Gemini Flash + approved-fact grounding, post-processing, and match-eval caching; verified with 206 automated tests.
+- **[Daily Friends — AI Persona iOS & Web App](https://daily-friends-web.vercel.app)** · Co-Founder & CTO · 3-person team · [Case Study](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/daily-friends.md)<br/>
+  Built the SwiftUI iOS TestFlight beta, Vercel web app, and Supabase backend (11 SQL migrations, Realtime, RLS, APNs). Switched from heavier models to Vertex AI Gemini Flash with approved-fact grounding, post-processing, and response/evaluation caching; verified with 206 automated tests.
 
   <a href="https://daily-friends-web.vercel.app">
     <img src="assets/daily-friends-showcase.png" alt="Daily Friends live landing, MyRoom, and 2D Seoul Plaza screens" width="100%" />
@@ -28,52 +28,61 @@ I study Industrial Management Engineering at Korea University and founded **SDA*
     <img src="assets/ku-sda-preview.png" alt="KU-SDA official website ku-sda.com" width="100%" />
   </a>
 
-- **[Evidence-Tracked AI Research CLI](https://github.com/jameshui0228/korea-startup-intelligence-team-marketplace)** · Open-Source (Python · SQLite) · [Case Study](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/startup-intelligence.md)<br/>
+- **[Evidence-Tracked AI Research CLI](https://github.com/jameshui0228/korea-startup-intelligence-team-marketplace)** · Open-Source · Python · SQLite · [Case Study](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/startup-intelligence.md)<br/>
   Separates primary sources, confirmed facts, assumptions, and counterevidence in SQLite so LLM research does not mix guesses with verified facts; validated with 586 Python tests.
 
 ---
 
-### Data Analysis, Causal Inference & Scouting
+### Data Analysis, Modeling & Scouting
 
-- **[KBO 10-Day Demotion Causal Inference (2023–2026)](https://github.com/jameshui0228/kbo-demotion-causal-inference-2023-2026)** · `723K Roster Rows · 882K 3D Pitches · 1:3 Matching & DiD` · [Case Study](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/kbo-demotion-causal-inference-2023-2026.md)<br/>
-  Evaluated whether 10–25 day minor-league reset demotions actually improve slumped players. Leave-Out 1:3 Mahalanobis matching, Event-Study, and DiD show **98–100% of observed rebounds are regression to the mean (`p = 0.83 / 0.86`)**, while quantifying call-up opportunity cost (`-11.6p wOBA`).
+- **[Samsung Lions FA Valuation & 2027 Simulation](https://github.com/jameshui0228/samsung-lions-fa-valuation-2026-2027)** · `882K 3D Pitches · Skill PCA · 10K Monte Carlo` · [Case Study](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/samsung-lions-fa-valuation-2026-2027.md)<br/>
+  Used 882K-pitch 3D expected metrics (`xERA 5-Fold CV R² 0.582`, Empirical-Bayes `xwOBA`) and 8D/10D skill PCA embeddings to separate Tae-In Won's unlucky undervaluation (`ERA 4.52` vs `xERA 3.56`) from Ja-Wook Koo's `.415` BABIP spike. Combined KBO ABS zone-jump testing (`p = 0.00003`) with a 10,000-run 2027 Monte Carlo simulation showing how distributed `+7.8 WAR` replacement restores a dual-departure baseline from `72.3` to `78.7` wins (`85.8%` playoff odds).
 
-  <a href="https://github.com/jameshui0228/kbo-demotion-causal-inference-2023-2026">
-    <img src="https://raw.githubusercontent.com/jameshui0228/kbo-demotion-causal-inference-2023-2026/main/outputs/figures/fig1_event_study_parallel_trends.png" alt="KBO 10-Day Demotion Event-Study and Matched Control Comparison" width="100%" />
+  <a href="https://github.com/jameshui0228/samsung-lions-fa-valuation-2026-2027">
+    <img src="https://raw.githubusercontent.com/jameshui0228/samsung-lions-fa-valuation-2026-2027/main/magazine/charts/fig4_front_office_decision_and_2027_mc.png" alt="Samsung Lions team WAR dependence and 10,000-run 2027 Monte Carlo win distributions" width="100%" />
+  </a>
+
+- **[KBO Winning Formula (2023–2026)](https://github.com/jameshui0228/kbo-winning-formula-2023-2026)** · `40 Team-Seasons · KU-SDA Magazine Feature` · [Case Study](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/kbo-winning-formula-2023-2026.md)<br/>
+  Across all 40 KBO team-seasons (2023–2026), domestic WAR explained `81.0%` of win variance versus `28.2%` for foreign/Asian-quota WAR — a 5× standardized effect gap (`β 0.826` vs `0.167`). Five-pillar decomposition (`R² 0.853`) showed domestic bullpens (`r = +0.789`) and 6th+ batter depth (`r = +0.715`) drove standings far more than top-5 regulars (`r = +0.470`), while 1-run records and RISP clutch gaps behaved like year-over-year noise.
+
+  <a href="https://github.com/jameshui0228/kbo-winning-formula-2023-2026">
+    <img src="https://raw.githubusercontent.com/jameshui0228/kbo-winning-formula-2023-2026/main/magazine/charts/fig2_five_pillars_depth.png" alt="KBO six-pillar win correlations and yearly playoff vs non-playoff WAR gaps" width="100%" />
   </a>
 
 - **[Woo-Suk Go: MLB Failure & 5-Day KBO Rebound 3D Forensics](https://github.com/jameshui0228/kbo-mlb-go-woosuk-forensics-2023-2026)** · `KBO 3D · AAA Statcast · MLB Hawk-Eye` · [Case Study](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/kbo-mlb-go-woosuk-forensics-2023-2026.md)<br/>
-  A–B–A natural experiment explaining how the same `152 km/h` fastball dropped from top 1.7% in KBO to bottom 0.7% MLB bullpen stuff (`Stuff+ 82.0`, ERA `9.00`) before rebounding 5 days later in KBO (`ERA 1.57`, `99.3%ile CSW%`).
+  A–B–A natural experiment explaining how the same `152 km/h` fastball dropped from top 1.7% in KBO to bottom 0.7% MLB bullpen stuff (`Stuff+ 82.0`, `ERA 9.00`) before rebounding 5 days later in KBO (`ERA 1.57`, `99.3%ile CSW%`).
 
   <a href="https://github.com/jameshui0228/kbo-mlb-go-woosuk-forensics-2023-2026">
     <img src="https://raw.githubusercontent.com/jameshui0228/kbo-mlb-go-woosuk-forensics-2023-2026/main/outputs/figures/fig1_aba_league_cliff.png" alt="Woo-Suk Go Cross-League Stuff Cliff and 4-Year Trajectory" width="100%" />
   </a>
 
 - **[MLB Macro Trends & Chicago White Sox Target Scouting](https://github.com/jameshui0228/mlb-white-sox-scouting)** · `2.77M Statcast Pitches · Active MLB Scout Feedback` · [Case Study](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/mlb-white-sox-scouting.md)<br/>
-  Domain-adapted MLB+AAA screening (`1,213 → 156 → 3 → Wilber Dotel`), outfield evaluation (`Tyrone Taylor`), 5-page executive brief, and a 1-page front-office scouting standard refined after coffee-chat feedback with an active MLB (Arizona Diamondbacks) scout.
+  Built a domain-adapted screening funnel across 1,213 MLB and AAA pitchers to identify top target `Wilber Dotel` alongside an outfield evaluation of `Tyrone Taylor`. Incorporated feedback from an active MLB (Arizona Diamondbacks) scout into a 1-page front-office scouting standard and 5-page executive brief.
+
+  <a href="https://github.com/jameshui0228/mlb-white-sox-scouting">
+    <img src="https://raw.githubusercontent.com/jameshui0228/mlb-white-sox-scouting/main/presentation_and_magazine/charts/fig3_funnel_and_domain_adaptation.png" alt="MLB and AAA 1,213-pitcher 5-Gate screening funnel and AAA-to-MLB variance-preserving domain adaptation chart" width="100%" />
+  </a>
 
 <details>
-<summary><strong>More Analytics, Optimization & ML Projects (7 studies)</strong></summary>
+<summary><strong>More Analytics, Optimization & ML Projects (5 studies)</strong></summary>
 
 - **[2027 KBO Unsigned FA Valuation & Optimal Matching](https://github.com/jameshui0228/kbo-2027-fa-optimal-fit-matching)** — 882K 3D pitches, FA compensation taxes, Hungarian linear assignment & 10,000-run Monte Carlo simulation.
-- **[Samsung Lions FA Valuation & 2027 Simulation](https://github.com/jameshui0228/samsung-lions-fa-valuation-2026-2027)** — 882K-pitch xERA (`R² 0.582`), skill PCA embeddings, ABS analysis & 10,000-run simulation.
 - **[KBO Count Game Theory & Absorbing Markov Chain](https://github.com/jameshui0228/kbo-count-game-theory-2023-2026)** — 12-state absorbing Markov chain, 2D kernel expected-wOBA surface & within-pitcher fixed effects.
 - **[KBO Summer Heat Physics (2023–2026)](https://github.com/jameshui0228/kbo-summer-heat-physics-2023-2026)** — 2,866-game weather + 882K 3D pitch aerodynamics & Gocheok Dome natural experiment.
-- **[KBO Winning Formula (2023–2026)](https://github.com/jameshui0228/kbo-winning-formula-2023-2026)** — 40 team-seasons domestic depth vs. foreign WAR decomposition & KU-SDA magazine feature.
 - **[KBO Foreign Player Recruitment (23p Proposal)](https://github.com/jameshui0228/kbo-foreign-player-recruitment)** — 1,745 multi-league players; identified entity-level validation drop (`AUC 0.833 → 0.650`) and integrated contract constraints.
 - **[Statiz KBO Pre-Game Win Prediction (2nd Place)](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/statiz-kbo-prediction.md)** — Daily API snapshots across 232 live games with probability calibration in the overconfident 60–70% band.
 
-See the complete evidence-linked index in **[data-analysis-portfolio](https://github.com/jameshui0228/data-analysis-portfolio)**.
+See the complete evidence-linked index in [**data-analysis-portfolio**](https://github.com/jameshui0228/data-analysis-portfolio).
 
 </details>
 
-*Note: The KBO 3D tracking series builds on a shared 882K-pitch and 723K-roster pipeline, using AI coding tools for rapid iteration while independently checking statistical assumptions, placebo tests, and edge cases.*
+*Note: The KBO 3D tracking series builds on a shared 882K-pitch pipeline, using AI coding tools for rapid module iteration while independently cross-checking statistical assumptions, edge cases, and figures.*
 
 ---
 
 ## Core Toolkit
 
-- **Analysis & Modeling:** Python, Pandas, NumPy, scikit-learn, CatBoost, LightGBM, XGBoost, causal inference (matching, DiD), optimization, Monte Carlo, grouped & temporal validation
-- **AI & LLM Systems:** Vertex AI Gemini, OpenAI API, grounded/verified outputs, response caching, AI-assisted engineering & verification (Codex)
+- **Analysis & Modeling:** Python, Pandas, NumPy, scikit-learn, CatBoost, LightGBM, XGBoost, statistical modeling & natural experiments, optimization, Monte Carlo, grouped & temporal validation
+- **AI & LLM Systems:** Vertex AI Gemini, OpenAI API, grounded/verified outputs, response caching, AI-assisted engineering workflows & test verification
 - **Web, App & Backend:** Next.js, TypeScript, SwiftUI (iOS TestFlight · APNs), Supabase (PostgreSQL, Auth, Realtime, RLS, Edge Functions), SQLite, Vercel, Playwright & automated testing
 - **Product & Operations:** Problem framing, MVP scoping, user-test iteration, structured reports, non-developer handover documentation
