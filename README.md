@@ -22,7 +22,7 @@ I study Industrial Management Engineering at Korea University and founded **SDA*
   </a>
 
 - **[KU-SDA: Data Analytics Society & Official Platform](https://ku-sda.com)** · Co-Founder & President (3 cohorts) · [Case Study](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/sda-leadership.md)<br/>
-  Led 21 weekly regular sessions and presented at 2026 BDAI SUMMIT. Shipped `ku-sda.com` and internal CSV auto-scoring on Next.js, TypeScript, and Supabase (40 SQL migrations, Storage, RLS), verified with 71 Playwright E2E tests and handed over with non-developer operating docs.
+  Founded the society from scratch, designed its 3-cohort curriculum, and led 21 weekly regular sessions plus a presentation at 2026 BDAI SUMMIT. To preserve member projects and session archives across cohorts, I solo-built and deployed `ku-sda.com` and its internal CSV auto-scoring platform end-to-end on Next.js, TypeScript, and Supabase (40 SQL migrations, 71 Playwright E2E tests), complete with handover docs for non-developer officers.
 
   <a href="https://ku-sda.com">
     <img src="assets/ku-sda-preview.png" alt="KU-SDA official website ku-sda.com" width="100%" />
