@@ -4,7 +4,7 @@
 
 **데이터로 가설을 검증하고, 실제로 동작하는 서비스와 실무 도구까지 직접 만듭니다.**
 
-고려대학교 산업경영공학부에서 공부하며 데이터 분석 학회 **SDA를 공동 창립해 1~3기 회장으로 운영**하고 있습니다. AI 기반 iOS·웹 서비스 개발부터 통계 모델링·데이터 분석, 학회 운영과 문서화까지 직접 맡아 왔습니다.
+고려대학교 산업경영공학부에서 공부하며 스포츠 데이터 분석 학회 **SDA를 공동 창립해 1~3기 회장으로 운영**하고 있습니다. AI 기반 iOS·웹 서비스 개발부터 통계 모델링·데이터 분석, 학회 운영과 문서화까지 직접 맡아 왔습니다.
 
 [전체 포트폴리오](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/README.ko.md) · [Daily Friends (Live)](https://daily-friends-web.vercel.app) · [SDA 홈페이지](https://ku-sda.com) · [이메일](mailto:jameshui0228@gmail.com)
 
@@ -21,11 +21,11 @@
     <img src="assets/daily-friends-showcase.png" alt="데일리 프렌즈 랜딩, 마이룸, 2D 성수역 광장 화면" width="100%" />
   </a>
 
-- **[고려대학교 데이터 분석 학회 SDA 창립·운영](https://ku-sda.com)** · 공동 창립자 · 1~3기 회장 · [운영 사례](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/sda-leadership.ko.md)<br/>
+- **[고려대학교 스포츠 데이터 분석 학회 SDA 창립·운영](https://ku-sda.com)** · 공동 창립자 · 1~3기 회장 · [운영 사례](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/sda-leadership.ko.md)<br/>
   학회 설립부터 3개 기수 커리큘럼과 운영 체계를 직접 세우고, 매주 정규 세션 21회차와 2026 BDAI SUMMIT 발표를 이끌었습니다. 기수별 세션과 부원들의 결과물을 한곳에 아카이빙하기 위해 기획부터 개발·배포까지 단독으로 공식 웹사이트 `ku-sda.com`과 내부 대회 CSV 자동 채점 시스템을 구축했으며, Next.js·TypeScript·Supabase 기반 40개 SQL 마이그레이션과 Playwright E2E 71건으로 검증하고 비개발 운영진용 인수인계 문서까지 정리했습니다.
 
   <a href="https://ku-sda.com">
-    <img src="assets/ku-sda-preview.png" alt="고려대학교 데이터 분석 학회 SDA 공식 웹사이트 ku-sda.com" width="100%" />
+    <img src="assets/ku-sda-preview.png" alt="고려대학교 스포츠 데이터 분석 학회 SDA 공식 웹사이트 ku-sda.com" width="100%" />
   </a>
 
 - **[근거 정리용 AI 리서치 CLI 도구](https://github.com/jameshui0228/korea-startup-intelligence-team-marketplace)** · 개인 프로젝트 · Python · SQLite · [정리 문서](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/startup-intelligence.ko.md)<br/>

@@ -4,7 +4,7 @@
 
 **Turning messy questions into verified analyses, working AI products, and reusable tools.**
 
-I study Industrial Management Engineering at Korea University and co-founded **SDA**, a student-led data analytics society where I serve as president. My work spans AI product engineering, statistical modeling, data analysis, and community operations.
+I study Industrial Management Engineering at Korea University and co-founded **SDA**, a student-led sports data analytics society where I serve as president. My work spans AI product engineering, statistical modeling, data analysis, and community operations.
 
 [Full Portfolio](https://github.com/jameshui0228/data-analysis-portfolio) · [Daily Friends (Live)](https://daily-friends-web.vercel.app) · [SDA](https://ku-sda.com) · [Email](mailto:jameshui0228@gmail.com)
 
@@ -21,7 +21,7 @@ I study Industrial Management Engineering at Korea University and co-founded **S
     <img src="assets/daily-friends-showcase.png" alt="Daily Friends live landing, MyRoom, and 2D Seoul Plaza screens" width="100%" />
   </a>
 
-- **[KU-SDA: Data Analytics Society & Official Platform](https://ku-sda.com)** · Co-Founder & President (3 cohorts) · [Case Study](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/sda-leadership.md)<br/>
+- **[KU-SDA: Sports Data Analytics Society & Official Platform](https://ku-sda.com)** · Co-Founder & President (3 cohorts) · [Case Study](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/sda-leadership.md)<br/>
   Established the society's 3-cohort curriculum and operating structure, leading 21 weekly regular sessions and a presentation at 2026 BDAI SUMMIT. To archive each cohort's sessions and member projects in one place, I solo-built and deployed `ku-sda.com` and its internal CSV auto-scoring platform end-to-end on Next.js, TypeScript, and Supabase (40 SQL migrations, 71 Playwright E2E tests), along with handover docs for non-developer officers.
 
   <a href="https://ku-sda.com">
