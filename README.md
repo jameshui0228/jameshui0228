@@ -56,6 +56,13 @@ I study Industrial Management Engineering at Korea University and co-founded **S
     <img src="https://raw.githubusercontent.com/jameshui0228/kbo-winning-formula-2023-2026/main/magazine/charts/fig2_five_pillars_depth.png" alt="KBO six-pillar win correlations and yearly playoff vs non-playoff WAR gaps" width="100%" />
   </a>
 
+- **[Bin Kwak (2026): 3D Pitch Sequencing, 150ms Tunneling & Catcher Confounding](https://github.com/jameshui0228/doosan-kwak-bin-pitch-sequencing-2026)** · `221K KBO Pitches · Markov RV/100 · Empirical-Bayes` · [Case Study](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/doosan-kwak-bin-pitch-sequencing-2026.md)<br/>
+  Debunked the naive "rookie catcher effect" (`Jun-ho Yun .235 vs. Eui-ji Yang .283`) via first-half confounding control (`p = 0.956`, controlled OLS `p = 0.758`), then audited all 19 2-pitch Markov sequences across Kwak's 2,664 pitches — uncovering the #1 `Cutter → Changeup` 3D tunnel (`23.1 cm → 49.3 cm`, `2.13x`, `RV/100 -4.98`) vs. the #19 `Cutter → 4-Seam` timing-priming trap (`RV/100 +2.82`, 10k-permutation `p = 0.0057`, validated across 56,661 KBO fastballs) and a zero-velocity-cost 2027 reallocation plan (`-2.94 to -6.05` runs/season).
+
+  <a href="https://github.com/jameshui0228/doosan-kwak-bin-pitch-sequencing-2026">
+    <img src="https://raw.githubusercontent.com/jameshui0228/doosan-kwak-bin-pitch-sequencing-2026/main/charts/fig3_same_fastball_paradox.png" alt="Bin Kwak 154 km/h 4-seam paradox by preceding pitch and 56,661-pitch KBO cross-validation" width="100%" />
+  </a>
+
 - **[Woo-Suk Go: MLB Failure & 5-Day KBO Rebound 3D Forensics](https://github.com/jameshui0228/kbo-mlb-go-woosuk-forensics-2023-2026)** · `KBO 3D · AAA Statcast · MLB Hawk-Eye` · [Case Study](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/kbo-mlb-go-woosuk-forensics-2023-2026.md)<br/>
   A–B–A natural experiment explaining how the same `152 km/h` fastball dropped from top 1.7% in KBO to bottom 0.7% MLB bullpen stuff (`Stuff+ 82.0`, `ERA 9.00`) before rebounding 5 days later in KBO (`ERA 1.57`, `99.3%ile CSW%`).
 

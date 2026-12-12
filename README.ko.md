@@ -56,6 +56,13 @@
     <img src="https://raw.githubusercontent.com/jameshui0228/kbo-winning-formula-2023-2026/main/magazine/charts/fig2_five_pillars_depth.png" alt="KBO 6대 전력 축 승수 상관계수와 연도별 가을야구 상위 5팀 대 하위 5팀 WAR 격차" width="100%" />
   </a>
 
+- **[두산 곽빈 154km/h 포심·3D 터널링 & 포수 교란 해부 (2026)](https://github.com/jameshui0228/doosan-kwak-bin-pitch-sequencing-2026)** · `22만 구 실측 RV · 150ms 3D 터널링 · 경험적 베이즈` · [사례 요약](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/doosan-kwak-bin-pitch-sequencing-2026.ko.md)<br/>
+  단순 집계에서 나타난 '신예 윤준호 효과'(`.235` vs 양의지 `.283`)가 후반기 편중에 따른 시기 교란임을 통제 검증(`p = 0.956`, 다변량 OLS `p = 0.758`)으로 밝히고, 곽빈 2,664구의 19대 2구 마르코프 전이를 해부했습니다. 1위 황금 터널 `커터 → 체인지업`(`23.1 cm → 49.3 cm`, `2.13배`, `RV/100 -4.98`)과 19위 꼴찌 함정 `커터 → 포심`(`RV/100 +2.82`, 순열검정 `p = 0.0057`, KBO `56,661구` 교차검증)을 규명해 구속 증가 없이 시즌 `2.94–6.05실점`을 아끼는 2027 처방전을 도출했습니다.
+
+  <a href="https://github.com/jameshui0228/doosan-kwak-bin-pitch-sequencing-2026">
+    <img src="https://raw.githubusercontent.com/jameshui0228/doosan-kwak-bin-pitch-sequencing-2026/main/charts/fig3_same_fastball_paradox.png" alt="곽빈 154km/h 포심 직전 구종별 성적 및 2026 KBO 56,661구 교차검증" width="100%" />
+  </a>
+
 - **[고우석 MLB 실패 & 5일 뒤 KBO 복귀 3D 해부](https://github.com/jameshui0228/kbo-mlb-go-woosuk-forensics-2023-2026)** · `KBO 3D · AAA 스탯캐스트 · MLB 호크아이` · [사례 요약](https://github.com/jameshui0228/data-analysis-portfolio/blob/main/projects/kbo-mlb-go-woosuk-forensics-2023-2026.ko.md)<br/>
   같은 `152 km/h` 직구가 KBO 상위 1.7%에서 MLB 하위 0.7%(`Stuff+ 82.0`, `ERA 9.00`)로 급락했다가 5일 뒤 KBO 복귀전에서 `ERA 1.57`(`CSW% 99.3%ile`)로 반등한 A–B–A 자연실험을 3D 물리 트래킹으로 규명했습니다.
 
